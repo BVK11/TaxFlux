@@ -1,0 +1,6 @@
+{
+  "name": "TaxFlux: Crypto Tax-Loss-Harvesting Assistant",
+  "description": "A comprehensive crypto tax-loss-harvesting tool to identify losses, estimate tax savings, track lots, and generate compliant reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  .light-theme {
+    --bg-main: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --text-primary: #0F172A;
+    --text-secondary: #64748B;
+    --border-color: #E2E8F0;
+    --table-header: #F8FAFC;
+    --row-hover: #EEF2FF;
+    --row-selected: #F0F9FF;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.08);
+  }
+
+  .dark-theme {
+    --bg-main: #0F172A;
+    --bg-card: #1E293B;
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+    --border-color: #334155;
+    --table-header: #334155;
+    --row-hover: #1e293b;
+    --row-selected: #1e293b;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.5);
+  }
+}
+
+body {
+  @apply transition-colors duration-200;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.card-professional {
+  @apply rounded-2xl border transition-all duration-300;
+  background-color: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-xl);
+}
+
+.card-professional:hover {
+  @apply -translate-y-1;
+  box-shadow: 0 25px 30px -5px rgb(0 0 0 / 0.12);
+}
+
+/* Custom Checkbox scale on hover */
+input[type="checkbox"] {
+  @apply transition-transform duration-200;
+}
+
+input[type="checkbox"]:hover {
+  @apply scale-110;
+}
+
+/* Custom Scrollbar */
+.scrollbar-custom::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: #0f172a;
+  border-radius: 10px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background: #4f46e5;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
+/* Firefox Support */
+.scrollbar-custom {
+  scrollbar-width: thin;
+  scrollbar-color: #4f46e5 #0f172a;
+}
